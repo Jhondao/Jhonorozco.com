@@ -1,26 +1,52 @@
-# JhonOrozco.com - Portafolio Personal
+# jhonorozco.com
 
-Este es el repositorio del sitio web de portafolio personal [JhonOrozco.com](https://JhonOrozco.com), desarrollado con **React**, **Next.js**, y **Tailwind CSS**. El sitio está diseñado para mostrar mi experiencia y proyectos como desarrollador web, con un enfoque en tecnologías frontend y creación de experiencias de usuario excepcionales.
+Sitio personal de Jhon Orozco — Ingeniería de Sistemas, integración de plataformas, automatización de procesos y desarrollo de software. Construido con **Next.js (App Router)**, **React 18** y **Tailwind CSS**. Contenido en español, sin base de datos: todo el contenido vive como datos estáticos en [data.tsx](data.tsx).
 
-## Tecnologías Utilizadas
+## Rutas
 
-- **React**: Biblioteca para construir interfaces de usuario.
-- **Next.js**: Framework de React para aplicaciones web optimizadas con generación de contenido estático y server-side rendering (SSR).
-- **Tailwind CSS**: Framework CSS de utilidad para un diseño moderno y responsive sin escribir CSS personalizado.
+- `/` — home: hero, problemas que resuelve, soluciones, portafolio, testimonios, contacto.
+- `/sobre-mi` — trayectoria, experiencia, educación y proyectos personales.
+- `/soluciones/[slug]` — detalle de cada solución listada en el home.
 
-## Funcionalidades
+## Tecnologías
 
-- **Introducción del Sitio**: Resumen de lo que ofrece el portafolio y una bienvenida a los visitantes.
-- **Sobre Mí**: Información detallada sobre mi trayectoria profesional, habilidades y formación.
-- **Experiencia**: Detalles sobre mi experiencia laboral y proyectos en los que he trabajado.
-- **Portafolio de Proyectos**: Muestra de los proyectos más destacados, con detalles sobre la tecnología utilizada y enlaces a los repositorios.
-- **Servicios**: Descripción de los servicios que ofrezco como desarrollador web.
-- **Testimonios**: Opiniones de clientes y colaboradores sobre el trabajo que he realizado.
-- **Y más**: Otras secciones que pueden incluir blog, contacto, y enlaces a redes sociales.
+- **Next.js** con **exportación estática** (`output: "export"` en [next.config.mjs](next.config.mjs)) — no hay Route Handlers, SSR ni middleware, porque el sitio se despliega como archivos estáticos.
+- **Tailwind CSS**, con componentes de **shadcn/ui** sobre **Radix UI**.
+- **next-themes** para modo oscuro.
+- **react-hook-form + zod** para el formulario de contacto.
 
-## Instalación y Uso
+## Formulario de contacto
 
-1. Clona este repositorio:
+[components/contact-form.tsx](components/contact-form.tsx) envía el formulario directamente desde el navegador a [Web3Forms](https://web3forms.com) (no hay backend propio, por diseño: el sitio es 100% estático). Necesita una variable de entorno:
 
-   ```bash
-   git clone https://github.com/tuusuario/JhonOrozco.com.git
+```bash
+NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY=tu_access_key
+```
+
+Las access keys de Web3Forms están pensadas para ser públicas (se usan desde el cliente), no son un secreto.
+
+## Instalación y uso
+
+```bash
+git clone https://github.com/Jhondao/Jhonorozco.com.git
+cd Jhonorozco.com
+npm install
+cp .env.example .env   # si existe; si no, crea .env con la variable de arriba
+npm run dev            # http://localhost:3000
+```
+
+Scripts disponibles:
+
+```bash
+npm run dev              # servidor de desarrollo
+npm run build            # build de producción (genera ./out)
+npm run start            # sirve el build de producción
+npm run lint             # next lint
+npm run optimize-images  # optimiza las imágenes en /public
+```
+
+No hay suite de tests configurada en este repositorio.
+
+## Despliegue
+
+El sitio se despliega a **GitHub Pages** con dominio propio. [.github/workflows/nextjs.yml](.github/workflows/nextjs.yml) construye el sitio con `next build` y publica el contenido de `./out` en cada push a `master`. El dominio personalizado se declara en [public/CNAME](public/CNAME), que Next.js copia a `./out` en cada build (por eso vive ahí y no en la raíz del repo: solo lo que está en `public/` se incluye en la exportación estática).

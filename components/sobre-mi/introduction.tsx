@@ -27,7 +27,7 @@ export default function Introduction() {
                         {/* Main heading */}
                         <div>
                             <h3 className='text-xl md:text-2xl text-slate-600 dark:text-slate-400 mb-2'>
-                                Hola, Soy
+                                Hola, soy
                             </h3>
                             <h1 className='text-5xl md:text-6xl lg:text-7xl font-bold mb-4 leading-tight'>
                                 <span className='bg-gradient-to-r from-blue-800 via-blue-700 to-blue-800 dark:from-blue-400 dark:via-blue-300 dark:to-blue-400 bg-clip-text text-transparent'>
@@ -96,7 +96,7 @@ export default function Introduction() {
                             <div className='absolute inset-0 bg-gradient-to-t from-blue-700/20 via-transparent to-transparent z-10'></div>
                             <Image
                                 src="/imagen_perfil_jhonorozco.png"
-                                alt="Jhon Orozco - Full Stack / Frontend Developer"
+                                alt="Jhon Orozco - Integración de Sistemas y Desarrollo de Software"
                                 width={450}
                                 height={450}
                                 className='w-full h-auto'

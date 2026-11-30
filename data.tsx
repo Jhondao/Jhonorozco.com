@@ -34,7 +34,7 @@ export const itemsNavbar = [
     },
     {
         id: 6,
-        title: "Sobre mi",
+        title: "Sobre Mí",
         icon: <UserRound className="w-5 h-5 md:w-6 md:h-6" />,
         link: "/sobre-mi",
     },
@@ -292,21 +292,21 @@ export const dataTestimonials = [
         id: 3,
         name: "Johana Orozco, CEO Team up Integral Services",
         description:
-            "Jhon Dayron realizó un muy buen trabajo al crear y lanzar la página web para nuestro proyecto www.teamupintegral.com en todo el proceso destacó su profesionalismo desde la presentación de la propuesta acorde a nuestras solicitudes hasta la retroalimentación y capacitación que nos brindó para entender el producto. Fue paciente con nuestros requerimientos y además nos proporcionó información y valiosas recomendaciones. Definitivamente buscaremos de su asistencia para proyectos futuros",
+            "Jhon Dayron realizó un muy buen trabajo al crear y lanzar la página web para nuestro proyecto www.teamupintegral.com. En todo el proceso destacó su profesionalismo desde la presentación de la propuesta acorde a nuestras solicitudes hasta la retroalimentación y capacitación que nos brindó para entender el producto. Fue paciente con nuestros requerimientos y además nos proporcionó información y valiosas recomendaciones. Definitivamente buscaremos de su asistencia para proyectos futuros.",
         imageUrl: "/profile-1.jpeg",
     },
     {
         id: 4,
         name: "Patricia Mejia - Trascender Cooperativa",
         description:
-            "La experiencia con el servicio brindado por Jhon fue excelente, destacamos la calidad, la agilidad y la puntualidad en la entrega del proyecto. La página web de Trascender cooperativa ahora es más llamativa y funcional. Definitivamente recomiendo su servicio",
+            "La experiencia con el servicio brindado por Jhon fue excelente, destacamos la calidad, la agilidad y la puntualidad en la entrega del proyecto. La página web de Trascender Cooperativa ahora es más llamativa y funcional. Definitivamente recomiendo su servicio.",
         imageUrl: "/profile-1.jpeg",
     },
     {
         id: 5,
         name: "Diego Osorio - CEO Maximus Store",
         description:
-            "Quiero darle mi agradecimiento y recomendación al Sr Jhon Dayron por su profesionalismos y dedicación para crear la página Web de mi negocio y mantener activa y en movimiento la publicidad en las redes sociales, mil gracias y muchos éxitos! ",
+            "Quiero darle mi agradecimiento y recomendación al Sr. Jhon Dayron por su profesionalismo y dedicación para crear la página web de mi negocio y mantener activa y en movimiento la publicidad en las redes sociales, mil gracias y muchos éxitos!",
         imageUrl: "/profile-3.jpeg",
     },
 ];
@@ -396,7 +396,7 @@ export const dataContact = [
     },
     {
         id: 3,
-        title: "Github",
+        title: "GitHub",
         subtitle: "github.com/jhondao",
         link: "https://github.com/jhondao",
         icon: <Code2 />,
@@ -437,7 +437,7 @@ export const dataAboutMe = [
 export const itemsNavbarAboutMe = [
     {
         id: 1,
-        title: "Home",
+        title: "Inicio",
         icon: <Home className="w-5 h-5 md:w-6 md:h-6" />,
         link: "/",
     },
@@ -490,7 +490,7 @@ export const dataEducacion = [
     },
     {
         id: 3,
-        title: "Tecnologo ADSI",
+        title: "Tecnólogo ADSI",
         institution: "SENA",
         period: "2016 - 2018",
         description: "Formación integral en desarrollo de software, bases de datos, arquitectura de sistemas y gestión de proyectos tecnológicos."
