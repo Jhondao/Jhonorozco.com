@@ -9,7 +9,7 @@ type ScriptLine =
 
 const script: ScriptLine[] = [
     { type: "prompt", text: "whoami" },
-    { type: "output", text: "Jhon Orozco — Ingeniería de Sistemas", className: "text-cyan-400 font-semibold" },
+    { type: "output", text: "Jhon Orozco — Ingeniería de Sistemas", className: "text-blue-400 font-semibold" },
     { type: "blank" },
     { type: "prompt", text: "cat mision.txt" },
     { type: "output", text: "Conectar sistemas, automatizar procesos" },
@@ -85,7 +85,7 @@ export default function TerminalHero() {
                                 <span>
                                     {shown}
                                     {stillTyping && (
-                                        <span className="inline-block w-2 h-4 bg-cyan-400 ml-0.5 animate-pulse align-middle" />
+                                        <span className="inline-block w-2 h-4 bg-blue-400 ml-0.5 animate-pulse align-middle" />
                                     )}
                                 </span>
                             </div>
@@ -100,13 +100,13 @@ export default function TerminalHero() {
                 {lineIndex >= script.length && (
                     <div className="flex gap-2">
                         <span className="text-blue-400">$</span>
-                        <span className="inline-block w-2 h-4 bg-cyan-400 ml-0.5 animate-pulse align-middle" />
+                        <span className="inline-block w-2 h-4 bg-blue-400 ml-0.5 animate-pulse align-middle" />
                     </div>
                 )}
             </div>
 
             {/* Status bar */}
-            <div className="flex items-center justify-center md:justify-between flex-wrap gap-x-6 gap-y-1 px-4 py-2.5 bg-gradient-to-r from-blue-600 to-cyan-600 text-white text-xs font-sans">
+            <div className="flex items-center justify-center md:justify-between flex-wrap gap-x-6 gap-y-1 px-4 py-2.5 bg-gradient-to-r from-blue-800 to-blue-800 text-white text-xs font-sans">
                 <span><strong className="font-bold">50+</strong> Proyectos</span>
                 <span><strong className="font-bold">100%</strong> Satisfacción</span>
                 <span><strong className="font-bold">24/7</strong> Soporte</span>

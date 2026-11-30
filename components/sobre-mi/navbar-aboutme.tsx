@@ -18,7 +18,7 @@ export default function NavbarAboutMe() {
                         key={item.id}
                         className={`relative group cursor-pointer px-1.5 sm:px-3 md:px-4 py-2 md:py-2.5 rounded-full transition duration-150 ${
                             activeId === item.id
-                                ? 'bg-gradient-to-br from-blue-500 to-cyan-600 text-white'
+                                ? 'bg-gradient-to-br from-blue-700 to-blue-800 text-white'
                                 : 'hover:bg-slate-400 dark:hover:bg-slate-800'
                         }`}
                     >

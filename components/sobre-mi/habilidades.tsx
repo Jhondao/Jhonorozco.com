@@ -10,13 +10,13 @@ export default function Habilidades() {
             <div className='max-w-6xl mx-auto'>
                 {/* Header */}
                 <div className='text-center mb-16'>
-                    <div className='inline-block px-4 py-2 mb-4 rounded-full bg-gradient-to-r from-blue-500/10 to-cyan-500/10 dark:from-blue-500/20 dark:to-cyan-500/20 backdrop-blur-sm border border-blue-500/20'>
-                        <span className='text-sm font-medium bg-gradient-to-r from-blue-600 to-cyan-600 dark:from-blue-400 dark:to-cyan-400 bg-clip-text text-transparent'>
+                    <div className='inline-block px-4 py-2 mb-4 rounded-full bg-gradient-to-r from-blue-700/10 to-blue-700/10 dark:from-blue-700/20 dark:to-blue-700/20 backdrop-blur-sm border border-blue-700/20'>
+                        <span className='text-sm font-medium bg-gradient-to-r from-blue-800 to-blue-800 dark:from-blue-400 dark:to-blue-400 bg-clip-text text-transparent'>
                             Habilidades Blandas
                         </span>
                     </div>
                     <h2 className='text-4xl md:text-5xl font-bold mb-4'>
-                        <span className='bg-gradient-to-r from-blue-600 to-cyan-600 dark:from-blue-400 dark:to-cyan-400 bg-clip-text text-transparent'>
+                        <span className='bg-gradient-to-r from-blue-800 to-blue-800 dark:from-blue-400 dark:to-blue-400 bg-clip-text text-transparent'>
                             Habilidades
                         </span>
                         <span className='text-slate-800 dark:text-white'> blandas</span>
@@ -33,10 +33,10 @@ export default function Habilidades() {
                         return (
                             <div
                                 key={skill.id}
-                                className='group relative bg-white dark:bg-slate-800/50 rounded-2xl p-6 border border-slate-200 dark:border-slate-700 hover:border-blue-500/50 dark:hover:border-blue-500/50 transition-all duration-300 hover:shadow-xl hover:shadow-blue-500/10 hover:-translate-y-1'
+                                className='group relative bg-white dark:bg-slate-800/50 rounded-2xl p-6 border border-slate-200 dark:border-slate-700 hover:border-blue-700/50 dark:hover:border-blue-700/50 transition-all duration-300 hover:shadow-xl hover:shadow-blue-700/10 hover:-translate-y-1'
                             >
                                 {/* Gradient overlay on hover */}
-                                <div className='absolute inset-0 bg-gradient-to-br from-blue-500/5 to-cyan-500/5 dark:from-blue-500/10 dark:to-cyan-500/10 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300'></div>
+                                <div className='absolute inset-0 bg-gradient-to-br from-blue-700/5 to-blue-700/5 dark:from-blue-700/10 dark:to-blue-700/10 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300'></div>
 
                                 <div className='relative z-10'>
                                     {/* Icon */}
@@ -45,7 +45,7 @@ export default function Habilidades() {
                                     </div>
 
                                     {/* Content */}
-                                    <h3 className='text-lg font-bold mb-2 text-slate-800 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors'>
+                                    <h3 className='text-lg font-bold mb-2 text-slate-800 dark:text-white group-hover:text-blue-800 dark:group-hover:text-blue-400 transition-colors'>
                                         {skill.title}
                                     </h3>
                                     <p className='text-sm text-slate-600 dark:text-slate-300 leading-relaxed'>
@@ -54,7 +54,7 @@ export default function Habilidades() {
                                 </div>
 
                                 {/* Decorative corner gradient */}
-                                <div className='absolute top-0 right-0 w-24 h-24 bg-gradient-to-br from-blue-500/10 to-cyan-500/10 rounded-2xl blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500'></div>
+                                <div className='absolute top-0 right-0 w-24 h-24 bg-gradient-to-br from-blue-700/10 to-blue-700/10 rounded-2xl blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500'></div>
                             </div>
                         );
                     })}

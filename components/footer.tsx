@@ -11,7 +11,7 @@ const Footer = () => {
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-12 mb-8">
                     {/* Brand Section */}
                     <div className="space-y-4">
-                        <h3 className="text-2xl font-bold bg-gradient-to-r from-blue-600 to-cyan-600 dark:from-blue-400 dark:to-cyan-400 bg-clip-text text-transparent">
+                        <h3 className="text-2xl font-bold bg-gradient-to-r from-blue-800 to-blue-800 dark:from-blue-400 dark:to-blue-400 bg-clip-text text-transparent">
                             JhonOrozco.com
                         </h3>
                         <p className="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">
@@ -23,7 +23,7 @@ const Footer = () => {
                                 href="https://github.com/jhondao"
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="p-2 rounded-lg bg-slate-200 dark:bg-slate-800 hover:bg-gradient-to-br hover:from-blue-500 hover:to-cyan-600 text-slate-700 dark:text-slate-300 hover:text-white transition-all duration-300 hover:scale-110"
+                                className="p-2 rounded-lg bg-slate-200 dark:bg-slate-800 hover:bg-gradient-to-br hover:from-blue-700 hover:to-blue-800 text-slate-700 dark:text-slate-300 hover:text-white transition-all duration-300 hover:scale-110"
                             >
                                 <Github className="w-5 h-5" />
                             </a>
@@ -31,13 +31,13 @@ const Footer = () => {
                                 href="https://www.linkedin.com/in/jhondao-orozco/"
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="p-2 rounded-lg bg-slate-200 dark:bg-slate-800 hover:bg-gradient-to-br hover:from-blue-500 hover:to-cyan-600 text-slate-700 dark:text-slate-300 hover:text-white transition-all duration-300 hover:scale-110"
+                                className="p-2 rounded-lg bg-slate-200 dark:bg-slate-800 hover:bg-gradient-to-br hover:from-blue-700 hover:to-blue-800 text-slate-700 dark:text-slate-300 hover:text-white transition-all duration-300 hover:scale-110"
                             >
                                 <Linkedin className="w-5 h-5" />
                             </a>
                             <a
                                 href="mailto:jhondao.desarrollo@hotmail.com"
-                                className="p-2 rounded-lg bg-slate-200 dark:bg-slate-800 hover:bg-gradient-to-br hover:from-blue-500 hover:to-cyan-600 text-slate-700 dark:text-slate-300 hover:text-white transition-all duration-300 hover:scale-110"
+                                className="p-2 rounded-lg bg-slate-200 dark:bg-slate-800 hover:bg-gradient-to-br hover:from-blue-700 hover:to-blue-800 text-slate-700 dark:text-slate-300 hover:text-white transition-all duration-300 hover:scale-110"
                             >
                                 <Mail className="w-5 h-5" />
                             </a>
@@ -52,25 +52,25 @@ const Footer = () => {
                         <nav className="flex flex-col gap-2">
                             <Link
                                 href="/soluciones"
-                                className="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors text-sm"
+                                className="text-slate-600 dark:text-slate-400 hover:text-blue-800 dark:hover:text-blue-400 transition-colors text-sm"
                             >
                                 Soluciones
                             </Link>
                             <Link
                                 href="/#portfolio"
-                                className="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors text-sm"
+                                className="text-slate-600 dark:text-slate-400 hover:text-blue-800 dark:hover:text-blue-400 transition-colors text-sm"
                             >
                                 Portafolio
                             </Link>
                             <Link
                                 href="/#contact"
-                                className="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors text-sm"
+                                className="text-slate-600 dark:text-slate-400 hover:text-blue-800 dark:hover:text-blue-400 transition-colors text-sm"
                             >
                                 Contacto
                             </Link>
                             <Link
                                 href="/sobre-mi"
-                                className="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors text-sm"
+                                className="text-slate-600 dark:text-slate-400 hover:text-blue-800 dark:hover:text-blue-400 transition-colors text-sm"
                             >
                                 Sobre Mí
                             </Link>
@@ -106,7 +106,7 @@ const Footer = () => {
             </div>
 
             {/* Decorative gradient */}
-            <div className="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-blue-500 via-cyan-500 to-blue-500"></div>
+            <div className="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-blue-700 via-blue-700 to-blue-700"></div>
         </footer>
     );
 }

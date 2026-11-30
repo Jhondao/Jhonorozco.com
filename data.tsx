@@ -317,7 +317,7 @@ export const dataProcess = [
         title: "Descubrimiento",
         description: "Entiendo tus necesidades, objetivos y audiencia para trazar el camino al éxito.",
         icon: <Lightbulb />,
-        color: "from-blue-600 to-cyan-500",
+        color: "from-blue-800 to-blue-700",
         delay: 100
     },
     {
@@ -325,7 +325,7 @@ export const dataProcess = [
         title: "Diseño y Arquitectura",
         description: "Diseño la arquitectura técnica de la solución —integración, automatización o desarrollo— antes de escribir una línea de código.",
         icon: <Brush />,
-        color: "from-blue-600 to-cyan-500",
+        color: "from-blue-800 to-blue-700",
         delay: 200
     },
     {
@@ -333,7 +333,7 @@ export const dataProcess = [
         title: "Desarrollo",
         description: "Transformo el diseño en una solución robusta y escalable utilizando tecnología de punta.",
         icon: <Code2 />,
-        color: "from-blue-600 to-cyan-500",
+        color: "from-blue-800 to-blue-700",
         delay: 300
     },
     {
@@ -341,7 +341,7 @@ export const dataProcess = [
         title: "Lanzamiento y Soporte",
         description: "Despliegue final y acompañamiento continuo para asegurar el rendimiento óptimo.",
         icon: <Zap />,
-        color: "from-blue-600 to-cyan-500",
+        color: "from-blue-800 to-blue-700",
         delay: 400
     }
 ];
@@ -445,31 +445,31 @@ export const itemsNavbarAboutMe = [
         id: 2,
         title: "Sobre Mí",
         icon: <UserRound className="w-5 h-5 md:w-6 md:h-6" />,
-        link: "#about-me",
+        link: "/sobre-mi#about-me",
     },
     {
         id: 3,
         title: "Experiencia",
         icon: <Code2 className="w-5 h-5 md:w-6 md:h-6" />,
-        link: "#experience",
+        link: "/sobre-mi#experience",
     },
     {
         id: 4,
         title: "Habilidades",
         icon: <Sparkles className="w-5 h-5 md:w-6 md:h-6" />,
-        link: "#soft-skills",
+        link: "/sobre-mi#soft-skills",
     },
     {
         id: 5,
         title: "Educación",
         icon: <BookText className="w-5 h-5 md:w-6 md:h-6" />,
-        link: "#educacion",
+        link: "/sobre-mi#educacion",
     },
     {
         id: 6,
         title: "Contacto",
         icon: <Mail className="w-5 h-5 md:w-6 md:h-6" />,
-        link: "#contact",
+        link: "/sobre-mi#contact",
     },
 ];
 
@@ -587,21 +587,21 @@ export const dataSoftSkills = [
         title: "Resolución de Problemas",
         description: "Capacidad para analizar situaciones complejas y encontrar soluciones efectivas y creativas.",
         icon: Lightbulb,
-        color: "from-blue-500 to-cyan-600"
+        color: "from-blue-700 to-blue-800"
     },
     {
         id: 2,
         title: "Trabajo en Equipo",
         description: "Colaboración efectiva con equipos multidisciplinarios para alcanzar objetivos comunes.",
         icon: Users,
-        color: "from-blue-500 to-cyan-600"
+        color: "from-blue-700 to-blue-800"
     },
     {
         id: 3,
         title: "Orientación a Resultados",
         description: "Enfoque en la entrega de proyectos de calidad cumpliendo plazos y expectativas.",
         icon: Target,
-        color: "from-blue-500 to-cyan-600"
+        color: "from-blue-700 to-blue-800"
 
     },
     {
@@ -609,7 +609,7 @@ export const dataSoftSkills = [
         title: "Comunicación Efectiva",
         description: "Habilidad para transmitir ideas técnicas de forma clara tanto a equipos técnicos como no técnicos.",
         icon: MessageSquare,
-        color: "from-blue-500 to-cyan-600"
+        color: "from-blue-700 to-blue-800"
 
     },
     {
@@ -617,7 +617,7 @@ export const dataSoftSkills = [
         title: "Gestión del Tiempo",
         description: "Organización y priorización eficiente de tareas para maximizar la productividad.",
         icon: Clock,
-        color: "from-blue-500 to-cyan-600"
+        color: "from-blue-700 to-blue-800"
 
     },
     {
@@ -625,7 +625,7 @@ export const dataSoftSkills = [
         title: "Adaptabilidad",
         description: "Flexibilidad para aprender nuevas tecnologías y adaptarse a cambios en proyectos.",
         icon: Zap,
-        color: "from-blue-500 to-cyan-600"
+        color: "from-blue-700 to-blue-800"
     }
 ];
 

@@ -45,13 +45,13 @@ export default function Problemas() {
             <div className="max-w-6xl mx-auto">
                 {/* Header */}
                 <div className="text-center mb-16">
-                    <div className="inline-block px-4 py-2 mb-4 rounded-full bg-gradient-to-r from-blue-500/10 to-cyan-500/10 dark:from-blue-500/20 dark:to-cyan-500/20 backdrop-blur-sm border border-blue-500/20">
-                        <span className="text-sm font-medium bg-gradient-to-r from-blue-600 to-cyan-600 dark:from-blue-400 dark:to-cyan-400 bg-clip-text text-transparent">
+                    <div className="inline-block px-4 py-2 mb-4 rounded-full bg-gradient-to-r from-blue-700/10 to-blue-700/10 dark:from-blue-700/20 dark:to-blue-700/20 backdrop-blur-sm border border-blue-700/20">
+                        <span className="text-sm font-medium bg-gradient-to-r from-blue-800 to-blue-800 dark:from-blue-400 dark:to-blue-400 bg-clip-text text-transparent">
                             ¿Te suena familiar?
                         </span>
                     </div>
                     <h2 className="text-4xl md:text-5xl font-bold mb-4">
-                        <span className="bg-gradient-to-r from-blue-600 to-cyan-600 dark:from-blue-400 dark:to-cyan-400 bg-clip-text text-transparent">
+                        <span className="bg-gradient-to-r from-blue-800 to-blue-800 dark:from-blue-400 dark:to-blue-400 bg-clip-text text-transparent">
                             Problemas
                         </span>
                         <span className="text-slate-800 dark:text-white"> que puedo resolver</span>
@@ -68,9 +68,9 @@ export default function Problemas() {
                         return (
                             <div
                                 key={item.id}
-                                className="group relative bg-white dark:bg-slate-800/50 rounded-2xl p-6 border border-slate-200 dark:border-slate-700 hover:border-blue-500/50 dark:hover:border-blue-500/50 transition-all duration-300"
+                                className="group relative bg-white dark:bg-slate-800/50 rounded-2xl p-6 border border-slate-200 dark:border-slate-700 hover:border-blue-700/50 dark:hover:border-blue-700/50 transition-all duration-300"
                             >
-                                <div className="inline-flex p-3 rounded-xl bg-gradient-to-br from-blue-500 to-cyan-600 mb-4">
+                                <div className="inline-flex p-3 rounded-xl bg-gradient-to-br from-blue-700 to-blue-800 mb-4">
                                     <Icon className="w-5 h-5 text-white" />
                                 </div>
                                 <h3 className="font-bold text-slate-800 dark:text-white mb-2">

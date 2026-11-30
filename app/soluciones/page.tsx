@@ -40,8 +40,8 @@ export default function SolucionesPage() {
             <Navbar />
             <section className="pt-32 pb-16 px-6">
                 <div className="max-w-4xl mx-auto text-center">
-                    <div className="inline-block px-4 py-2 mb-4 rounded-full bg-gradient-to-r from-blue-500/10 to-cyan-500/10 dark:from-blue-500/20 dark:to-cyan-500/20 backdrop-blur-sm border border-blue-500/20">
-                        <span className="text-sm font-medium bg-gradient-to-r from-blue-600 to-cyan-600 dark:from-blue-400 dark:to-cyan-400 bg-clip-text text-transparent">
+                    <div className="inline-block px-4 py-2 mb-4 rounded-full bg-gradient-to-r from-blue-700/10 to-blue-700/10 dark:from-blue-700/20 dark:to-blue-700/20 backdrop-blur-sm border border-blue-700/20">
+                        <span className="text-sm font-medium bg-gradient-to-r from-blue-800 to-blue-800 dark:from-blue-400 dark:to-blue-400 bg-clip-text text-transparent">
                             Soluciones
                         </span>
                     </div>

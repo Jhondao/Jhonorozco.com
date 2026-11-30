@@ -27,7 +27,7 @@ export default function PresentacionProfesional() {
                         </p>
                         <Link
                             href="/sobre-mi"
-                            className="inline-flex items-center gap-2 text-blue-600 dark:text-blue-400 font-semibold hover:gap-3 transition-all"
+                            className="inline-flex items-center gap-2 text-blue-800 dark:text-blue-400 font-semibold hover:gap-3 transition-all"
                         >
                             Conocer mi trayectoria
                             <ArrowRight className="w-4 h-4" />

@@ -9,13 +9,13 @@ export default function Services() {
             <div className='max-w-6xl mx-auto'>
                 {/* Header */}
                 <div className='text-center mb-16'>
-                    <div className='inline-block px-4 py-2 mb-4 rounded-full bg-gradient-to-r from-blue-500/10 to-cyan-500/10 dark:from-blue-500/20 dark:to-cyan-500/20 backdrop-blur-sm border border-blue-500/20'>
-                        <span className='text-sm font-medium bg-gradient-to-r from-blue-600 to-cyan-600 dark:from-blue-400 dark:to-cyan-400 bg-clip-text text-transparent'>
+                    <div className='inline-block px-4 py-2 mb-4 rounded-full bg-gradient-to-r from-blue-700/10 to-blue-700/10 dark:from-blue-700/20 dark:to-blue-700/20 backdrop-blur-sm border border-blue-700/20'>
+                        <span className='text-sm font-medium bg-gradient-to-r from-blue-800 to-blue-800 dark:from-blue-400 dark:to-blue-400 bg-clip-text text-transparent'>
                             Lo que ofrezco
                         </span>
                     </div>
                     <h2 className='text-4xl md:text-5xl font-bold mb-4'>
-                        <span className='bg-gradient-to-r from-blue-600 to-cyan-600 dark:from-blue-400 dark:to-cyan-400 bg-clip-text text-transparent'>
+                        <span className='bg-gradient-to-r from-blue-800 to-blue-800 dark:from-blue-400 dark:to-blue-400 bg-clip-text text-transparent'>
                             Soluciones
                         </span>
                         <span className='text-slate-800 dark:text-white'> Tecnológicas</span>
@@ -31,22 +31,22 @@ export default function Services() {
                         <Link
                             key={solucion.id}
                             href={`/soluciones#${solucion.slug}`}
-                            className='group relative bg-white dark:bg-slate-800/50 rounded-2xl p-6 border border-slate-200 dark:border-slate-700 hover:border-blue-500/50 dark:hover:border-blue-500/50 transition-all duration-300 hover:shadow-xl hover:shadow-blue-500/10 hover:-translate-y-1'
+                            className='group relative bg-white dark:bg-slate-800/50 rounded-2xl p-6 border border-slate-200 dark:border-slate-700 hover:border-blue-700/50 dark:hover:border-blue-700/50 transition-all duration-300 hover:shadow-xl hover:shadow-blue-700/10 hover:-translate-y-1'
                             style={{ animationDelay: `${index * 100}ms` }}
                         >
                             {/* Gradient overlay on hover */}
-                            <div className='absolute inset-0 bg-gradient-to-br from-blue-500/5 to-cyan-500/5 dark:from-blue-500/10 dark:to-cyan-500/10 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300'></div>
+                            <div className='absolute inset-0 bg-gradient-to-br from-blue-700/5 to-blue-700/5 dark:from-blue-700/10 dark:to-blue-700/10 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300'></div>
 
                             <div className='relative z-10'>
                                 {/* Icon with gradient background */}
-                                <div className='inline-flex p-3 rounded-xl bg-gradient-to-br from-blue-500 to-cyan-600 mb-4 group-hover:scale-110 transition-transform duration-300 shadow-lg [&_svg]:w-5 [&_svg]:h-5'>
+                                <div className='inline-flex p-3 rounded-xl bg-gradient-to-br from-blue-700 to-blue-800 mb-4 group-hover:scale-110 transition-transform duration-300 shadow-lg [&_svg]:w-5 [&_svg]:h-5'>
                                     <div className='text-white'>
                                         {solucion.icon}
                                     </div>
                                 </div>
 
                                 {/* Title */}
-                                <h3 className='text-lg font-bold mb-2 text-slate-800 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors min-h-[3.5rem]'>
+                                <h3 className='text-lg font-bold mb-2 text-slate-800 dark:text-white group-hover:text-blue-800 dark:group-hover:text-blue-400 transition-colors min-h-[3.5rem]'>
                                     {solucion.title}
                                 </h3>
 
@@ -54,14 +54,14 @@ export default function Services() {
                                     {solucion.description}
                                 </p>
 
-                                <span className='inline-flex items-center gap-1 text-sm font-semibold text-blue-600 dark:text-blue-400'>
+                                <span className='inline-flex items-center gap-1 text-sm font-semibold text-blue-800 dark:text-blue-400'>
                                     Ver más
                                     <ArrowRight className='w-4 h-4 group-hover:translate-x-1 transition-transform' />
                                 </span>
                             </div>
 
                             {/* Decorative corner gradient */}
-                            <div className='absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-blue-500/10 to-cyan-500/10 rounded-2xl blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500'></div>
+                            <div className='absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-blue-700/10 to-blue-700/10 rounded-2xl blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500'></div>
                         </Link>
                     ))}
                 </div>
@@ -70,7 +70,7 @@ export default function Services() {
                 <div className='mt-10 text-center'>
                     <Link
                         href='/soluciones'
-                        className='inline-flex items-center gap-2 px-8 py-4 bg-gradient-to-r from-blue-600 to-cyan-600 hover:from-blue-700 hover:to-cyan-700 text-white rounded-full font-semibold transition-all duration-300 shadow-lg hover:shadow-xl hover:scale-105'
+                        className='inline-flex items-center gap-2 px-8 py-4 bg-gradient-to-r from-blue-800 to-blue-800 hover:from-blue-900 hover:to-blue-900 text-white rounded-full font-semibold transition-all duration-300 shadow-lg hover:shadow-xl hover:scale-105'
                     >
                         Explorar soluciones
                         <ArrowRight className='w-5 h-5' />
