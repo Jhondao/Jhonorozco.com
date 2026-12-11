@@ -2,9 +2,23 @@ import React from 'react';
 import { dataFaq } from '@/data';
 import { HelpCircle } from 'lucide-react';
 
+const faqJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: dataFaq.map((item) => ({
+        '@type': 'Question',
+        name: item.question,
+        acceptedAnswer: { '@type': 'Answer', text: item.answer },
+    })),
+};
+
 export default function FAQ() {
     return (
         <section className='py-20 px-6 bg-gradient-to-b from-transparent via-blue-50/10 to-transparent dark:via-blue-950/5' id="faq">
+            <script
+                type='application/ld+json'
+                dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+            />
             <div className='max-w-4xl mx-auto'>
                 {/* Header */}
                 <div className='text-center mb-16'>

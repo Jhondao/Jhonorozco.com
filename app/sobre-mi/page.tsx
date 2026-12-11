@@ -10,13 +10,23 @@ import NavbarAboutMe from '@/components/sobre-mi/navbar-aboutme';
 import SobreMi from '@/components/sobre-mi/sobre-mi';
 import Educacion from '@/components/sobre-mi/educacion';
 import Habilidades from '@/components/sobre-mi/habilidades';
+import { baseOpenGraph } from '@/lib/seo';
+
+const description =
+    'Conoce mi trayectoria como profesional de Ingeniería de Sistemas: experiencia laboral en integración de plataformas y desarrollo de software, stack técnico, educación y proyectos personales.';
 
 export const metadata: Metadata = {
     title: 'Sobre Mí',
-    description:
-        'Conoce mi trayectoria como profesional de Ingeniería de Sistemas: experiencia laboral en integración de plataformas y desarrollo de software, stack técnico, educación y proyectos personales.',
+    description,
     alternates: {
         canonical: '/sobre-mi',
+    },
+    openGraph: {
+        ...baseOpenGraph,
+        type: 'profile',
+        url: '/sobre-mi',
+        title: 'Sobre Mí | Jhon Orozco',
+        description,
     },
 };
 

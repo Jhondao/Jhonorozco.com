@@ -4,13 +4,22 @@ import Contact from '@/components/contact';
 import Footer from '@/components/footer';
 import SolucionDetalle from '@/components/soluciones/solucion-detalle';
 import { dataSoluciones } from '@/data';
+import { baseOpenGraph } from '@/lib/seo';
+
+const description =
+    'Integración de sistemas (ERP y e-commerce), automatización de procesos con n8n, desarrollo de software a medida y plataformas de e-commerce. Soluciones tecnológicas para empresas.';
 
 export const metadata: Metadata = {
     title: 'Soluciones',
-    description:
-        'Integración de sistemas (ERP y e-commerce), automatización de procesos con n8n, desarrollo de software a medida y plataformas de e-commerce. Soluciones tecnológicas para empresas.',
+    description,
     alternates: {
         canonical: '/soluciones',
+    },
+    openGraph: {
+        ...baseOpenGraph,
+        url: '/soluciones',
+        title: 'Soluciones | Jhon Orozco',
+        description,
     },
 };
 

@@ -6,10 +6,10 @@ import { ThemeProvider } from '../components/theme-provider';
 import Maintenance from '../components/maintenance';
 import { MAINTENANCE_MODE } from '../lib/site-config';
 import { CommandPalette } from '../components/command-palette';
+import { baseOpenGraph, siteUrl } from '../lib/seo';
 
 const urbanist = Urbanist({ subsets: ["latin"] });
 
-const siteUrl = "https://jhonorozco.com";
 const siteDescription =
   "Profesional de Ingeniería de Sistemas especializado en integración de sistemas, automatización de procesos y desarrollo de software para empresas. Conecto plataformas, automatizo operaciones y desarrollo soluciones a medida con React, Next.js, APIs y n8n.";
 
@@ -34,6 +34,7 @@ export const metadata: Metadata = {
   ],
   icons: {
     icon: "/favicon.ico",
+    apple: "/apple-icon.png",
   },
   verification: {
     google: "mMzSsvn3ko0x1qRD00S7GzBIqs3PVJjsi4Gn1f0OpcQ",
@@ -42,26 +43,16 @@ export const metadata: Metadata = {
     canonical: "/",
   },
   openGraph: {
-    type: "website",
-    locale: "es_CO",
-    url: siteUrl,
-    siteName: "Jhon Orozco | Integración y Desarrollo de Software",
+    ...baseOpenGraph,
+    url: "/",
     title: "Jhon Orozco | Integración de Sistemas y Desarrollo de Software",
     description: siteDescription,
-    images: [
-      {
-        url: "/imagen_perfil_jhonorozco.png",
-        width: 1000,
-        height: 1000,
-        alt: "Jhon Orozco - Integración de Sistemas y Desarrollo de Software",
-      },
-    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Jhon Orozco | Integración de Sistemas y Desarrollo de Software",
     description: siteDescription,
-    images: ["/imagen_perfil_jhonorozco.png"],
+    images: ["/og-image.png"],
   },
 };
 
